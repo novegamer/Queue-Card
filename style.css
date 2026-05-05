@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&display=swap');
+
+body { 
+    font-family: 'Sarabun', sans-serif; 
+    padding: 15px; 
+    background-color: #f0f2f5; 
+    color: #333;
+    margin: 0;
+}
+
+.container { max-width: 1200px; margin: auto; }
+
+h2 { 
+    color: #2c3e50; 
+    border-left: 5px solid #3498db; 
+    padding-left: 15px; 
+    margin-top: 30px;
+    font-size: 1.25rem;
+}
+
+.control-panel { 
+    background: #fff; 
+    padding: 20px; 
+    border-radius: 12px; 
+    margin-bottom: 20px; 
+    display: flex; 
+    flex-direction: row;
+    align-items: center; 
+    justify-content: space-between; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    gap: 15px;
+}
+
+.btn-rotate { 
+    background-color: #f39c12; 
+    color: white; 
+    border: none; 
+    padding: 12px 25px; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.btn-rotate:hover { background-color: #e67e22; }
+
+.inventory-grid { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px; 
+    margin-bottom: 25px; 
+}
+
+.inv-card { 
+    background: #fff; 
+    padding: 15px; 
+    border-radius: 12px; 
+    text-align: center; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-bottom: 4px solid #3498db;
+}
+
+.inv-value { font-size: 1.5rem; font-weight: bold; color: #2c3e50; display: block; }
+
+.table-container {
+    background: #fff;
+    border-radius: 12px;
+    overflow-x: auto; 
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+table { width: 100%; border-collapse: collapse; min-width: 600px; } /* ป้องกันตารางบีบจนอ่านไม่รู้เรื่อง */
+
+th { 
+    background-color: #2c3e50; 
+    color: white; 
+    padding: 12px; 
+    font-size: 0.85rem;
+}
+
+/* .head-book { background-color: #2980b9; }
+.head-white { background-color: #7f8c8d; }
+.head-black { background-color: #2c3e50; } */
+
+td { 
+    padding: 12px; 
+    border-bottom: 1px solid #f0f0f0; 
+    text-align: center; 
+    font-size: 0.9rem;
+}
+
+tr:nth-child(even) { background-color: #f9fbf9; }
+
+.item-count { display: block; font-size: 0.75rem; color: #ffeb3b; font-weight: normal; }
+
+.lucky-draw-box { 
+    background: #fff9e6; 
+    padding: 20px; 
+    border-radius: 12px; 
+    border: 2px dashed #f1c40f; 
+    margin: 25px 0;
+}
+
+.status-badge {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+    .control-panel { flex-direction: column; text-align: center; }
+    .inventory-grid { grid-template-columns: 1fr; } /* ยุบเหลือ 1 แถวในมือถือ */
+    .btn-rotate { width: 100%; }
+    h2 { font-size: 1.1rem; }
+}
